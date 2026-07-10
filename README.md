@@ -1,4 +1,4 @@
-# Hi, I'm Ranadheer Reddy Singi
+# Hi, I'm Ranadheer Reddy 
 
 **AI Engineer | Building Intelligent Systems for Education, Healthcare & Smart Cities**
 
